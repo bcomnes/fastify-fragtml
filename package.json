@@ -8,7 +8,7 @@
   },
   "dependencies": {
     "fastify-plugin": "^6.0.0",
-    "fragtml": "^0.0.9"
+    "fragtml": "^0.0.10"
   },
   "devDependencies": {
     "fastify": "^5.0.0",
